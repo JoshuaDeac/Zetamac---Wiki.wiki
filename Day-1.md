@@ -11,4 +11,4 @@ To Learning how to not have to look down at keyboard, I went on monkey type maxx
 Done some decent multiplication: PB is 33 on default multi, but got a few lucky ones so cant say im averaging it.
 I have spent maybe 1.5 hours today doing just multiplication.
 
-Getting 25+ consistently on 2-12 times 2-12, but im bottle necking at my 9 and 12 times tables for some reason. So im gonna spend another hour tomorrow first fixing those to consisntly get close to 30 on TT(times tables will be 2-12 by 2-12).
+Getting 25+ consistently on 2-12 times 2-12, but im bottle necking at my 9 and 12 times tables for some reason. So im gonna spend another hour tomorrow first fixing those to consisntly get closer to 30 on TT(times tables will be 2-12 by 2-12).
